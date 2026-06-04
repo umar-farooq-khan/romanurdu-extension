@@ -1,0 +1,29 @@
+{
+  "manifest_version": 3,
+  "name": "Roman Urdu Voice Typing",
+  "version": "1.0",
+  "description": "Bolo Urdu/Hindi - likhega Roman Urdu mein, seedha jahan cursor ho",
+  "permissions": [
+    "activeTab",
+    "storage",
+    "scripting"
+  ],
+  "host_permissions": [
+    "https://openrouter.ai/*"
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": {
+      "48": "icon.png"
+    }
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"]
+    }
+  ],
+  "icons": {
+    "48": "icon.png"
+  }
+}
